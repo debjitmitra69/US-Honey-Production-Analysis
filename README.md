@@ -81,6 +81,20 @@ The project includes:
 
 ![Honey Production Value](visualizations/honey_production_value_by_year.png)
 
+
+![Top 10 States by Average Price](visualizations/top_10_states_by_average_price.png)
+
+### Top 10 States by Honey Stocks (2020)
+
+![Top 10 States by Stock](visualizations/top_10_states_by_stock_2020.png)
+
+### Honey Yield Comparison
+
+![Yield Comparison](visualizations/yield_comparison.png)
+
+### Honey Production Correlation
+
+![Production Correlation](visualizations/honey_production_correlation.png)
 ## 🚀 How to Run the Project
 
 1. Clone this repository:
